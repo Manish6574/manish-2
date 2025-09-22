@@ -1,0 +1,11 @@
+<html>
+<body>
+<form>
+<select>
+<option value="maths"> maths </option>
+<option value="web tech"> web tech </option>
+<option value="dbms"> dbms </option>
+</select>
+
+</body>
+</html>
